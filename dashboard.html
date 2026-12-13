@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Student Dashboard - Student Placement Portal"
+    />
+    <meta name="keywords" content="Dashboard, Student Portal, Placement" />
+    <meta name="author" content="Your Name" />
+
+    <title>Student Dashboard - Student Placement Portal</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="icon" href="assets/images/favicon.png" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>Student Dashboard</h1>
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html">🎓 Placement Portal</a>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="companies.html">Companies</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html" class="login-btn">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main -->
+    <main>
+      <!-- Dashboard Hero -->
+
+      <section class="dashboard-hero">
+        <div class="hero-content">
+          <h1>Student Dashboard</h1>
+
+          <p>
+            Welcome back! Track your applications, interviews and placement
+            progress.
+          </p>
+        </div>
+      </section>
+
+      <!-- Profile -->
+
+      <section class="profile-section">
+        <div class="profile-card">
+          <img src="assets/images/AinaPhoto.jpeg" alt="Student Profile" />
+
+          <h2>Aina Marziya</h2>
+
+          <p>B.Tech - AI & ML</p>
+
+          <p>CGPA : 8.52</p>
+
+          <button class="btn">Edit Profile</button>
+        </div>
+      </section>
+
+      <!-- Statistics -->
+
+      <section class="stats-dashboard">
+        <div class="stat-box">
+          <h2>12</h2>
+
+          <p>Applications</p>
+        </div>
+
+        <div class="stat-box">
+          <h2>5</h2>
+
+          <p>Interviews</p>
+        </div>
+
+        <div class="stat-box">
+          <h2>2</h2>
+
+          <p>Offers</p>
+        </div>
+
+        <div class="stat-box">
+          <h2>80%</h2>
+
+          <p>Profile Complete</p>
+        </div>
+      </section>
+      <!--==================================
+        APPLIED JOBS
+===================================-->
+
+      <section class="dashboard-table">
+        <h2>Recent Applications</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Role</th>
+              <th>Status</th>
+              <th>Applied On</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>TCS</td>
+              <td>System Engineer</td>
+              <td><span class="status pending">Pending</span></td>
+              <td>02 Aug 2026</td>
+            </tr>
+
+            <tr>
+              <td>Infosys</td>
+              <td>Software Engineer</td>
+              <td><span class="status shortlisted">Shortlisted</span></td>
+              <td>29 Jul 2026</td>
+            </tr>
+
+            <tr>
+              <td>Accenture</td>
+              <td>Associate Software Engineer</td>
+              <td><span class="status selected">Selected</span></td>
+              <td>20 Jul 2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!--==================================
+      DASHBOARD GRID
+===================================-->
+
+      <section class="dashboard-grid">
+        <!-- Upcoming Interviews -->
+
+        <div class="dashboard-card">
+          <h2>Upcoming Interviews</h2>
+
+          <ul>
+            <li>
+              <strong>Capgemini</strong><br />
+              10 Aug 2026 - 10:00 AM
+            </li>
+
+            <li>
+              <strong>Cognizant</strong><br />
+              15 Aug 2026 - 2:00 PM
+            </li>
+          </ul>
+        </div>
+
+        <!-- Notifications -->
+
+        <div class="dashboard-card">
+          <h2>Notifications</h2>
+
+          <ul>
+            <li>✅ Resume Approved</li>
+
+            <li>📢 TCS Drive Open</li>
+
+            <li>🎉 Infosys shortlisted you</li>
+
+            <li>📅 Interview Schedule Updated</li>
+          </ul>
+        </div>
+      </section>
+
+      <!--==================================
+        PLACEMENT PROGRESS
+===================================-->
+
+      <section class="progress-section">
+        <h2>Placement Progress</h2>
+
+        <label>Profile Completion</label>
+
+        <progress value="80" max="100"></progress>
+
+        <p>80% Completed</p>
+      </section>
+
+      <!--==================================
+        QUICK ACTIONS
+===================================-->
+
+      <section class="quick-actions">
+        <h2>Quick Actions</h2>
+
+        <div class="action-grid">
+          <a href="jobs.html" class="action-card">
+            💼
+
+            <h3>Browse Jobs</h3>
+          </a>
+
+          <a href="apply.html" class="action-card">
+            📄
+
+            <h3>Apply Now</h3>
+          </a>
+
+          <a href="companies.html" class="action-card">
+            🏢
+
+            <h3>Companies</h3>
+          </a>
+
+          <a href="contact.html" class="action-card">
+            📞
+
+            <h3>Support</h3>
+          </a>
+        </div>
+      </section>
+
+      <!--==================================
+        ACHIEVEMENTS
+===================================-->
+
+      <section class="achievement-section">
+        <h2>Your Achievements</h2>
+
+        <div class="achievement-grid">
+          <div class="achievement-card">
+            🥇
+
+            <h3>First Application</h3>
+
+            <p>You successfully applied for your first job.</p>
+          </div>
+
+          <div class="achievement-card">
+            ⭐
+
+            <h3>Profile Completed</h3>
+
+            <p>Your profile is 80% complete.</p>
+          </div>
+
+          <div class="achievement-card">
+            🎯
+
+            <h3>Interview Ready</h3>
+
+            <p>You have two upcoming interviews.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <hr />
+
+      <address>
+        Placement Cell<br />
+        COER University<br />
+        Roorkee, Uttarakhand<br />
+
+        Email:
+        <a href="mailto:placement@college.com"> placement@college.com </a>
+
+        <br />
+
+        Phone:
+        <a href="tel:+919876543210"> +91 9876543210 </a>
+      </address>
+
+      <p>&copy; 2026 Student Placement Portal. All Rights Reserved.</p>
+
+      <p>
+        Last Updated:
+        <time datetime="2026-07-15"> July 15, 2026 </time>
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Student Registration - Student Placement Portal"
+    />
+    <meta name="keywords" content="Student Registration, Placement Portal" />
+    <meta name="author" content="Your Name" />
+
+    <title>Student Registration - Student Placement Portal</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="icon" href="assets/images/favicon.png" />
+  </head>
+  <body>
+    <header>
+      <h1>Student Registration</h1>
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html">🎓 Placement Portal</a>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="companies.html">Companies</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html" class="login-btn">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="register-section">
+        <div class="register-card">
+          <div class="register-header">
+            <h1>Student Registration</h1>
+
+            <p>Create your placement portal account</p>
+          </div>
+
+          <form action="#" method="post">
+            <!-- Form will come here -->
+            <h2>Personal Information</h2>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name"> Full Name </label>
+
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Enter your full name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email"> Email </label>
+
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone"> Mobile Number </label>
+
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="9876543210"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="dob"> Date of Birth </label>
+
+                <input type="date" id="dob" name="dob" required />
+              </div>
+            </div>
+
+            <h2>Academic Information</h2>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="branch"> Branch </label>
+
+                <select id="branch" name="branch" required>
+                  <option value="">Select Branch</option>
+
+                  <option>Computer Science Engineering</option>
+
+                  <option>Artificial Intelligence & Machine Learning</option>
+
+                  <option>Cyber Security</option>
+
+                  <option>Information Technology</option>
+
+                  <option>Electronics Engineering</option>
+
+                  <option>Mechanical Engineering</option>
+
+                  <option>Civil Engineering</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="semester"> Semester </label>
+
+                <select id="semester" name="semester" required>
+                  <option value="">Select Semester</option>
+
+                  <option>1</option>
+                  <option>2</option>
+                  <option>3</option>
+                  <option>4</option>
+                  <option>5</option>
+                  <option>6</option>
+                  <option>7</option>
+                  <option>8</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="college"> College Name </label>
+
+                <input
+                  type="text"
+                  id="college"
+                  name="college"
+                  placeholder="Enter your college name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="cgpa"> Current CGPA </label>
+
+                <input
+                  type="number"
+                  id="cgpa"
+                  name="cgpa"
+                  min="0"
+                  max="10"
+                  step="0.01"
+                  placeholder="Example: 8.25"
+                  required
+                />
+              </div>
+            </div>
+
+            <h2>Skills</h2>
+
+            <div class="form-group">
+              <label for="skills"> Technical Skills </label>
+
+              <textarea
+                id="skills"
+                name="skills"
+                rows="4"
+                placeholder="Example: Java, Python, HTML, CSS, JavaScript, SQL"
+                required
+              >
+              </textarea>
+            </div>
+            <div class="form-group">
+              <label for="resume"> Upload Resume </label>
+
+              <input
+                type="file"
+                id="resume"
+                name="resume"
+                accept=".pdf,.doc,.docx"
+                required
+              />
+            </div>
+            <h2>Placement Preferences</h2>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="role"> Preferred Job Role </label>
+
+                <select id="role" name="role" required>
+                  <option value="">Select Role</option>
+
+                  <option>Software Engineer</option>
+
+                  <option>Web Developer</option>
+
+                  <option>Java Developer</option>
+
+                  <option>Python Developer</option>
+
+                  <option>Data Analyst</option>
+
+                  <option>Cyber Security Analyst</option>
+
+                  <option>AI/ML Engineer</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="company"> Preferred Company </label>
+
+                <select id="company" name="company" required>
+                  <option value="">Select Company</option>
+
+                  <option>TCS</option>
+
+                  <option>Infosys</option>
+
+                  <option>Accenture</option>
+
+                  <option>Capgemini</option>
+
+                  <option>Wipro</option>
+
+                  <option>Cognizant</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="linkedin"> LinkedIn Profile </label>
+
+              <input
+                type="url"
+                id="linkedin"
+                name="linkedin"
+                placeholder="https://linkedin.com/in/yourprofile"
+              />
+            </div>
+            <h2>Account Security</h2>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="password"> Password </label>
+
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="Create a password"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="confirm-password"> Confirm Password </label>
+
+                <input
+                  type="password"
+                  id="confirm-password"
+                  name="confirm-password"
+                  placeholder="Re-enter your password"
+                  required
+                />
+              </div>
+            </div>
+            <div class="terms">
+              <label>
+                <input type="checkbox" required />
+                I agree to the Terms & Conditions and Privacy Policy.
+              </label>
+            </div>
+            <div class="button-group">
+              <button type="reset" class="reset-btn">Reset</button>
+
+              <button type="submit" class="btn">Register</button>
+            </div>
+            <p class="login-link">
+              Already have an account?
+
+              <a href="login.html"> Login Here </a>
+            </p>
+          </form>
+        </div>
+      </section>
+      <!--==========================
+        CONTACT FORM
+===========================-->
+
+      <section class="contact-form-section">
+        <div class="contact-form-container">
+          <h2>Send Us a Message</h2>
+
+          <p>
+            Fill out the form below and our placement team will get back to you.
+          </p>
+
+          <form action="#" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Enter your full name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="9876543210"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="Enter subject"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message"> Message </label>
+
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Write your message here..."
+                required
+              >
+              </textarea>
+            </div>
+
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <hr />
+
+      <address>
+        Placement Cell<br />
+        COER University<br />
+
+        Email:
+        <a href="mailto:placement@college.com"> placement@college.com </a>
+
+        <br />
+
+        Phone:
+        <a href="tel:+919876543210"> +91 9876543210 </a>
+      </address>
+
+      <p>&copy; 2026 Student Placement Portal</p>
+    </footer>
+  </body>
+</html>
